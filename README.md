@@ -23,10 +23,6 @@ Billing software tracks a shop’s total stock, but not which counter each item 
 ## Tech
 HTML, CSS and JavaScript; qrcodejs and jsQR for QR codes; browser storage and Web Crypto.
 
-## How it was built
-I defined the problem, workflow and features from my experience in the shop. The code was written with the help of Claude, an AI assistant.
-
-## Why I built it
-To reduce theft and the constant discrepancies caused by manual work, and to strategically increase revenue using detailed analysis backed by real data. It also brings the entire shop onto one app where everything can go through it, which makes the overall job easier
+ by real data. It also brings the entire shop onto one app where everything can go through it, which makes the overall job easier
 ## Run it
 Open `index.html` in a browser, or publish with GitHub Pages.
