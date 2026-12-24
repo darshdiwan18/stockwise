@@ -2,12 +2,13 @@
 
 Counter-level stock and staff management for small retail shops with many SKUs. The idea came from running our family watch shop in Meerut, where stock was counted by hand.
 
-**Status:** working prototype. Live demo: `https://YOUR-USERNAME.github.io/stockwise/` (app at `/app/`).
+**Status:** working prototype. Live demo: `https://darshdiwan18.github.io/stockwise/` (app at `/app/`).
 
 ## The problem
 Billing software tracks a shop’s total stock, but not which counter each item is on. A pull-out that nobody logs can go unnoticed.
 
 ## What the prototype does
+- **Stock analysis:** shows best sellers and slow movers, and flags what to reorder
 - QR code per counter for logging pull-outs, sales and stock counts
 - Owner approval for sales and for new stock
 - Repair tracking
@@ -26,7 +27,6 @@ HTML, CSS and JavaScript; qrcodejs and jsQR for QR codes; browser storage and We
 I defined the problem, workflow and features from my experience in the shop. The code was written with the help of Claude, an AI assistant.
 
 ## Why I built it
-_Write 3–4 sentences in your own words._
-
+To reduce theft and the constant discrepancies caused by manual work, and to strategically increase revenue using detailed analysis backed by real data. It also brings the entire shop onto one app where everything can go through it, which makes the overall job easier
 ## Run it
 Open `index.html` in a browser, or publish with GitHub Pages.
