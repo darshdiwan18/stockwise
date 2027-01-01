@@ -274,4 +274,7 @@ if(!T.some(x=>x[0]===U.t))U.t=T[0][0];$('app').innerHTML=V[U.t]();
 $('nav').innerHTML=T.map(x=>'<button class="'+(x[0]===U.t?'on':'')+'" onclick="go(\''+x[0]+'\')"><span>'+x[1]+'</span>'+x[2]+(x[0]==='appr'&&pn?'<i>'+pn+'</i>':'')+'</button>').join('');
 if(typeof QRCode!=='undefined')document.querySelectorAll('.qr').forEach(e=>{try{new QRCode(e,{text:'STOCKWISE:'+code(fc(e.dataset.c)),width:+e.dataset.w||84,height:+e.dataset.w||84,colorDark:'#031B3F',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.M})}catch(x){}})}
 openHash();addEventListener('hashchange',()=>{openHash();render()});vaultBoot(()=>{render()});setInterval(()=>{const a=document.activeElement.tagName;if(a!=='INPUT'&&a!=='SELECT')render()},30000);
+function setRole(r){U.r=r;U.t=r==='owner'?'dash':'scan';render()}
+function lockFix(){document.body.classList.remove('lk');const b=$('ol');if(b)b.remove()}
+const moreWithLock=V.more;V.more=()=>moreWithLock().replace(portalH(),'');
 </script></body></html>
