@@ -24,5 +24,4 @@ Billing software tracks a shop’s total stock, but not which counter each item 
 HTML, CSS and JavaScript; qrcodejs and jsQR for QR codes; browser storage and Web Crypto.
 
  by real data. It also brings the entire shop onto one app where everything can go through it, which makes the overall job easier
-## Run it
-Open `index.html` in a browser, or publish with GitHub Pages.
+
