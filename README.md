@@ -15,20 +15,18 @@ Billing software tracks a shop’s total stock, but not which counter each item 
 - Staff attendance, salary and incentives (incentives visible to the owner only)
 - English/Hindi and light/dark modes
 
-## Current limitations
-- Data stays in the browser on one device; there is no cloud server or sync between phones.
-- Reports and suggestions are calculated in the app; no trained AI model is used yet.
-- Staff names and records shown are demo data.
+ ## Advantages of use
+ Reduced chances of theft and lost stock.
+ Daily track of sales and strategic AI-based recommendations.
+ Staff overview including individual sales, incentives, and salary.
+ Brings the entire business onto one app where everything can go through it, making the overall job easier.
+
 
 ## Tech
 HTML, CSS and JavaScript; qrcodejs and jsQR for QR codes; browser storage and Web Crypto.
 
 
 
- ## Advantages 
- Reduced chances of theft and lost stock.
- Daily track of sales and strategic AI-based recommendations.
- Staff overview including individual sales, incentives, and salary.
- Brings the entire business onto one app where everything can go through it, making the overall job easier.
+
 
 
