@@ -23,5 +23,12 @@ Billing software tracks a shop’s total stock, but not which counter each item 
 ## Tech
 HTML, CSS and JavaScript; qrcodejs and jsQR for QR codes; browser storage and Web Crypto.
 
- by real data. It also brings the entire shop onto one app where everything can go through it, which makes the overall job easier
+ by real data. 
+
+ ## Advantages 
+ Reduced chances of theft and lost stock.
+ Daily track of sales and strategic AI-based recommendations.
+ Staff overview including individual sales, incentives, and salary.
+ Brings the entire business onto one app where everything can go through it, making the overall job easier.
+
 
