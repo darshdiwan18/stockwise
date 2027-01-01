@@ -2,7 +2,7 @@
 
 Counter-level stock and staff management for small retail shops with many SKUs. The idea came from running our family watch shop in Meerut, where stock was counted by hand.
 
-**Status:** working prototype. Live demo: `https://darshdiwan18.github.io/stockwise/` (app at `/app/`).
+**Status:** working application. Live demo: `https://darshdiwan18.github.io/stockwise/` (app at `/app/`).
 
 ## The problem
 Billing software tracks a shop’s total stock, but not which counter each item is on. A pull-out that nobody logs can go unnoticed.
