@@ -5,7 +5,7 @@ Counter-level stock and staff management for retail shops with many SKUs. The id
 **Status:** Working application. Website Preview: `https://darshdiwan18.github.io/stockwise/` , Application at 'app' document in HTML code 
 
 ## The problem
-Billing software tracks a shop’s total stock, but not which counter each item is on. A pull-out that nobody logs can go unnoticed.
+Billing software tracks a shop’s total stock, but not which counter each item is on. A pull-out that nobody logs can go unnoticed. Orders are made on instinct, not on strategy.
 
 ## What the prototype does
 - **Stock analysis:** shows best sellers and slow movers, and flags what to reorder
