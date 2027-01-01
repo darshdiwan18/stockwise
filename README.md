@@ -1,6 +1,6 @@
 # StockWise
 
-Counter-level stock and staff management for small retail shops with many SKUs. The idea came from running our family watch shop in Meerut, where stock was counted by hand.
+Counter-level stock and staff management for retail shops with many SKUs. The idea came from running our family watch shop in Meerut, where stock was counted by hand.
 
 **Status:** Working application. Website Preview: `https://darshdiwan18.github.io/stockwise/` , Application at 'app' document in HTML code 
 
